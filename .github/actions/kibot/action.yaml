@@ -9,7 +9,7 @@ inputs:
     required: true
 runs:
   using: 'docker'
-  image: 'docker://ceoloide/ergogen-freerouting:dev'
+  image: 'docker://ceoloide/ergogen-freerouting:k9_e4.3.0-568d7ae_f2.6.0'
   entrypoint: '/bin/bash'
   args:
     - '-c'

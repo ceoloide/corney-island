@@ -72,7 +72,7 @@ Spacing comes from `ks` and `kp`; column stagger and thumb positioning are defin
 The geometry build does not complete the PCB routing or validate manufacturing files. The full pipeline requires **Docker** in addition to the local Node dependencies:
 
 ```sh
-docker pull ceoloide/ergogen-freerouting:dev
+docker pull ceoloide/ergogen-freerouting:k9_e4.3.0-568d7ae_f2.6.0
 ./build.sh
 ```
 

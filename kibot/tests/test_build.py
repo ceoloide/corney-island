@@ -80,7 +80,7 @@ if 'kibot/routing_status.py' in args:
             self.assertIn('FAILED: routebad', result.stderr)
             self.assertNotIn('FAILED: good', result.stderr)
             calls = (root / 'calls.log').read_text().splitlines()
-            expected_image = image or 'ceoloide/ergogen-freerouting:dev'
+            expected_image = image or 'ceoloide/ergogen-freerouting:k9_e4.3.0-568d7ae_f2.6.0'
             for call in calls:
                 self.assertIn(f'run --user {os.getuid()}:{os.getgid()} -e HOME=/tmp ', call)
                 self.assertIn(expected_image + ' ', call)
